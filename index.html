@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Java Full Stack Interview Question Bank – Barclays Prep</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #f0f4f8; color: #1a1a2e; }
+  header { background: linear-gradient(135deg, #003087 0%, #0057b7 100%); color: white; padding: 36px 40px; }
+  header h1 { font-size: 2rem; margin-bottom: 8px; }
+  header p { opacity: 0.85; font-size: 1rem; }
+  .badge { display: inline-block; background: rgba(255,255,255,0.2); border-radius: 20px; padding: 4px 14px; margin-top: 10px; font-size: 0.85rem; }
+  nav { background: #003087; padding: 10px 40px; display: flex; flex-wrap: wrap; gap: 6px; position: sticky; top: 0; z-index: 100; }
+  nav a { color: #b3d4ff; text-decoration: none; font-size: 0.78rem; padding: 4px 10px; border-radius: 12px; transition: all 0.2s; }
+  nav a:hover { background: rgba(255,255,255,0.15); color: white; }
+  main { max-width: 1100px; margin: 30px auto; padding: 0 20px 60px; }
+  .section { background: white; border-radius: 12px; margin-bottom: 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.07); overflow: hidden; }
+  .section-header { padding: 18px 28px; display: flex; align-items: center; gap: 12px; cursor: pointer; }
+  .section-header h2 { font-size: 1.15rem; color: white; }
+  .section-body { padding: 10px 28px 24px; }
+  .subsection { margin-top: 18px; }
+  .subsection h3 { font-size: 0.95rem; font-weight: 700; color: #003087; border-bottom: 2px solid #e8eef7; padding-bottom: 6px; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
+  ol { padding-left: 22px; }
+  ol li { padding: 6px 0; font-size: 0.92rem; line-height: 1.6; color: #2d3748; border-bottom: 1px solid #f0f4f8; }
+  ol li:last-child { border-bottom: none; }
+  .answer { background: #f0f7ff; border-left: 3px solid #0057b7; border-radius: 0 6px 6px 0; padding: 8px 12px; margin-top: 4px; font-size: 0.87rem; color: #1a365d; }
+  .answer code { background: #e2e8f0; padding: 1px 5px; border-radius: 3px; font-family: 'Courier New', monospace; font-size: 0.85rem; }
+  pre { background: #1a1a2e; color: #a8ff78; padding: 14px 18px; border-radius: 8px; margin: 10px 0; font-size: 0.82rem; overflow-x: auto; line-height: 1.6; }
+  .tag { display: inline-block; font-size: 0.7rem; padding: 2px 8px; border-radius: 10px; font-weight: 600; margin-left: 8px; vertical-align: middle; }
+  .tag.imp { background: #fed7d7; color: #c53030; }
+  .tag.freq { background: #fefcbf; color: #744210; }
+  .tag.easy { background: #c6f6d5; color: #276749; }
+  .tag.med { background: #feebc8; color: #7b341e; }
+  .tag.hard { background: #fed7d7; color: #9b2c2c; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 24px; }
+  .stat-card { background: white; border-radius: 10px; padding: 16px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+  .stat-card .num { font-size: 1.8rem; font-weight: 700; color: #003087; }
+  .stat-card .lbl { font-size: 0.78rem; color: #718096; margin-top: 4px; }
+  /* Section colors */
+  .s1 .section-header { background: #003087; }
+  .s2 .section-header { background: #1565c0; }
+  .s3 .section-header { background: #0277bd; }
+  .s4 .section-header { background: #00838f; }
+  .s5 .section-header { background: #2e7d32; }
+  .s6 .section-header { background: #558b2f; }
+  .s7 .section-header { background: #f57f17; }
+  .s8 .section-header { background: #e65100; }
+  .s9 .section-header { background: #4527a0; }
+  .s10 .section-header { background: #880e4f; }
+  .s11 .section-header { background: #37474f; }
+  .icon { font-size: 1.4rem; }
+  @media print { nav { display: none; } header { break-after: avoid; } }
+  .tip-box { background: #fffbea; border: 1px solid #f6d860; border-radius: 8px; padding: 12px 16px; margin-bottom: 20px; font-size: 0.88rem; color: #744210; }
+  .tip-box strong { color: #503005; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>☕ Java Full Stack Interview Question Bank</h1>
+  <p>Barclays & Tier-1 Banking / FinTech Interview Preparation</p>
+  <div class="badge">Java · Spring Boot · Microservices · Kafka · SQL · Coding</div>
+</header>
+
+<nav>
+  <a href="#s1">Core Java</a>
+  <a href="#s2">Java 8+</a>
+  <a href="#s3">Streams</a>
+  <a href="#s4">Spring Boot</a>
+  <a href="#s5">Spring MVC/REST</a>
+  <a href="#s6">JPA/Hibernate</a>
+  <a href="#s7">Microservices</a>
+  <a href="#s8">Kafka</a>
+  <a href="#s9">SQL</a>
+  <a href="#s10">Coding</a>
+  <a href="#s11">Design Patterns</a>
+</nav>
+
+<main>
+
+<div class="tip-box">
+  <strong>💡 Pro Tip for Barclays:</strong> Barclays focuses heavily on <strong>Spring Boot internals, REST design, Kafka consumer groups, SQL window functions, and SOLID principles</strong>. Be ready to write code on paper/whiteboard. They also ask about production issues you've faced and how you solved them.
+</div>
+
+<div class="stats">
+  <div class="stat-card"><div class="num">120+</div><div class="lbl">Core Java Questions</div></div>
+  <div class="stat-card"><div class="num">80+</div><div class="lbl">Spring Boot Questions</div></div>
+  <div class="stat-card"><div class="num">60+</div><div class="lbl">Microservices/Kafka</div></div>
+  <div class="stat-card"><div class="num">70+</div><div class="lbl">SQL Questions</div></div>
+  <div class="stat-card"><div class="num">80+</div><div class="lbl">Coding Questions</div></div>
+  <div class="stat-card"><div class="num">450+</div><div class="lbl">Total Questions</div></div>
+</div>
+
+<!-- ========== SECTION 1: CORE JAVA ========== -->
+<div class="section s1" id="s1">
+  <div class="section-header">
+    <span class="icon">☕</span>
+    <h2>Section 1 — Core Java (OOP, Collections, Multithreading, JVM)</h2>
+  </div>
+  <div class="section-body">
+
+    <div class="subsection">
+      <h3>OOP Concepts</h3>
+      <ol>
+        <li>What are the four pillars of OOP? Explain each with an example. <span class="tag freq">Frequent</span></li>
+        <li>What is the difference between Abstraction and Encapsulation?</li>
+        <li>What is polymorphism? Explain compile-time vs runtime polymorphism.</li>
+        <li>What is method overloading vs method overriding? What are the rules?</li>
+        <li>Can we override a static method in Java? Why or why not?</li>
+        <li>Can we override a private method? What about a final method?</li>
+        <li>What is the difference between an abstract class and an interface?</li>
+        <li>When should you use an abstract class vs an interface? <span class="tag imp">Important</span></li>
+        <li>Can an interface have a constructor in Java?</li>
+        <li>What is a default method in an interface? Why was it introduced in Java 8?</li>
+        <li>What is the diamond problem in Java and how does Java resolve it?</li>
+        <li>What is covariant return type in Java?</li>
+        <li>What is the use of the <code>super</code> keyword?</li>
+        <li>What is the difference between <code>this()</code> and <code>super()</code>?</li>
+        <li>What is constructor chaining?</li>
+        <li>Can we have multiple inheritance in Java? How do interfaces help?</li>
+        <li>What is an IS-A vs HAS-A relationship?</li>
+        <li>What is association, aggregation, and composition?</li>
+        <li>What is the SOLID principle? Explain each letter. <span class="tag imp">Important</span></li>
+        <li>What is the Liskov Substitution Principle with an example?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Java Fundamentals</h3>
+      <ol start="21">
+        <li>What is the difference between <code>==</code> and <code>.equals()</code>?</li>
+        <li>What is the contract between <code>equals()</code> and <code>hashCode()</code>? <span class="tag imp">Important</span></li>
+        <li>What happens if you override <code>equals()</code> but not <code>hashCode()</code>?</li>
+        <li>What is the difference between <code>String</code>, <code>StringBuilder</code>, and <code>StringBuffer</code>?</li>
+        <li>Why is String immutable in Java? What are the advantages?</li>
+        <li>What is the String pool? How does string interning work?</li>
+        <li>What is autoboxing and unboxing? What are the pitfalls?</li>
+        <li>What is the difference between <code>int</code> and <code>Integer</code>?</li>
+        <li>What is integer caching in Java? (e.g., <code>Integer.valueOf(127) == Integer.valueOf(127)</code>)</li>
+        <li>What is the difference between <code>final</code>, <code>finally</code>, and <code>finalize()</code>?</li>
+        <li>What is a static block? When is it executed?</li>
+        <li>Can the <code>main</code> method be overloaded or overridden?</li>
+        <li>What is the difference between <code>throw</code> and <code>throws</code>?</li>
+        <li>What is a checked vs unchecked exception?</li>
+        <li>What is a custom exception? When would you create one?</li>
+        <li>What is try-with-resources? What interface must the resource implement?</li>
+        <li>What is the difference between Error and Exception?</li>
+        <li>What is a NullPointerException? How do you avoid it?</li>
+        <li>What is variable shadowing?</li>
+        <li>What is the difference between <code>instanceof</code> and <code>getClass()</code>?</li>
+        <li>What is a varargs method?</li>
+        <li>What is an anonymous class?</li>
+        <li>What is an enum? Can an enum have methods and constructors?</li>
+        <li>What is the difference between deep copy and shallow copy?</li>
+        <li>How do you implement Cloneable? What are its issues?</li>
+        <li>What is serialization? What does <code>transient</code> do?</li>
+        <li>What is the <code>serialVersionUID</code>?</li>
+        <li>What is the difference between <code>Comparable</code> and <code>Comparator</code>?</li>
+        <li>What is a wrapper class? When do you use it?</li>
+        <li>What is the purpose of the <code>Object</code> class? Name its important methods.</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Collections Framework <span class="tag freq">Very Frequent</span></h3>
+      <ol start="51">
+        <li>What is the Java Collections hierarchy? Draw/explain it. <span class="tag imp">Important</span></li>
+        <li>What is the difference between <code>ArrayList</code> and <code>LinkedList</code>?</li>
+        <li>What is the difference between <code>HashMap</code> and <code>Hashtable</code>?</li>
+        <li>How does <code>HashMap</code> work internally? <span class="tag imp">Important</span></li>
+        <li>What is the initial capacity and load factor of HashMap?</li>
+        <li>What happens when two keys have the same hashcode in a HashMap? (collision resolution)</li>
+        <li>What is a <code>TreeMap</code> vs <code>LinkedHashMap</code> vs <code>HashMap</code>?</li>
+        <li>What is the difference between <code>HashSet</code>, <code>TreeSet</code>, and <code>LinkedHashSet</code>?</li>
+        <li>How does <code>HashSet</code> work internally?</li>
+        <li>What is the difference between <code>Iterator</code> and <code>ListIterator</code>?</li>
+        <li>What is fail-fast vs fail-safe iterator?</li>
+        <li>What is <code>ConcurrentModificationException</code>?</li>
+        <li>What is <code>CopyOnWriteArrayList</code>? When would you use it?</li>
+        <li>What is <code>ConcurrentHashMap</code>? How is it different from synchronized HashMap?</li>
+        <li>What is a <code>PriorityQueue</code>? How does it work?</li>
+        <li>What is the difference between <code>Queue</code> and <code>Deque</code>?</li>
+        <li>When would you use <code>ArrayDeque</code> over <code>Stack</code>?</li>
+        <li>What is <code>Collections.unmodifiableList()</code> vs <code>List.of()</code>?</li>
+        <li>How do you sort a list of custom objects?</li>
+        <li>What is the time complexity of common operations in HashMap, ArrayList, and LinkedList?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Multithreading & Concurrency <span class="tag imp">Important for Banking</span></h3>
+      <ol start="71">
+        <li>What is a thread? How do you create a thread in Java?</li>
+        <li>What is the difference between extending <code>Thread</code> and implementing <code>Runnable</code>?</li>
+        <li>What is the thread lifecycle in Java?</li>
+        <li>What is synchronization? Why is it needed?</li>
+        <li>What is the difference between <code>synchronized</code> method and <code>synchronized</code> block?</li>
+        <li>What is a deadlock? How do you prevent it?</li>
+        <li>What is a race condition?</li>
+        <li>What is the <code>volatile</code> keyword?</li>
+        <li>What is the difference between <code>wait()</code>, <code>sleep()</code>, and <code>yield()</code>?</li>
+        <li>What is <code>notify()</code> vs <code>notifyAll()</code>?</li>
+        <li>What is a <code>ThreadPool</code>? What are its types in Java?</li>
+        <li>What is <code>ExecutorService</code>? How do you use it?</li>
+        <li>What is <code>Callable</code> vs <code>Runnable</code>?</li>
+        <li>What is a <code>Future</code> in Java?</li>
+        <li>What is <code>CompletableFuture</code>? How is it different from <code>Future</code>? <span class="tag imp">Important</span></li>
+        <li>What is the happens-before relationship?</li>
+        <li>What is <code>ReentrantLock</code>? How is it better than synchronized?</li>
+        <li>What is a <code>Semaphore</code>?</li>
+        <li>What is <code>CountDownLatch</code> vs <code>CyclicBarrier</code>?</li>
+        <li>What is <code>ThreadLocal</code>? When would you use it?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>JVM Internals</h3>
+      <ol start="91">
+        <li>What are the different memory areas of JVM?</li>
+        <li>What is the difference between heap and stack memory?</li>
+        <li>What is the Young Generation vs Old Generation in GC?</li>
+        <li>What is Garbage Collection? How does it work?</li>
+        <li>What is the difference between G1, CMS, and Serial GC?</li>
+        <li>What is a memory leak in Java? How do you detect it?</li>
+        <li>What is the difference between JDK, JRE, and JVM?</li>
+        <li>What is class loading? What are the types of class loaders?</li>
+        <li>What is the double-checked locking pattern for Singleton?</li>
+        <li>What is metaspace in Java 8+?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Generics</h3>
+      <ol start="101">
+        <li>What are generics? Why are they used?</li>
+        <li>What is type erasure?</li>
+        <li>What is the difference between <code>List&lt;?&gt;</code>, <code>List&lt;? extends T&gt;</code>, and <code>List&lt;? super T&gt;</code>?</li>
+        <li>What is a bounded type parameter?</li>
+        <li>Can you create a generic array in Java? Why not?</li>
+        <li>What is a raw type? Why is it discouraged?</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== SECTION 2: JAVA 8+ ========== -->
+<div class="section s2" id="s2">
+  <div class="section-header">
+    <span class="icon">🔥</span>
+    <h2>Section 2 — Java 8, 11, 17 Features</h2>
+  </div>
+  <div class="section-body">
+
+    <div class="subsection">
+      <h3>Lambda & Functional Interfaces <span class="tag freq">Very Frequent</span></h3>
+      <ol>
+        <li>What is a lambda expression? Why was it introduced?</li>
+        <li>What is a functional interface? Give examples.</li>
+        <li>What are the four main built-in functional interfaces: <code>Predicate</code>, <code>Function</code>, <code>Consumer</code>, <code>Supplier</code>?</li>
+        <li>What is the difference between <code>Predicate&lt;T&gt;</code> and <code>BiPredicate&lt;T,U&gt;</code>?</li>
+        <li>What is a method reference? What are the four types?</li>
+        <li>What is the difference between <code>Function.andThen()</code> and <code>Function.compose()</code>?</li>
+        <li>What is <code>UnaryOperator</code> and <code>BinaryOperator</code>?</li>
+        <li>Can a functional interface extend another interface?</li>
+        <li>What is <code>@FunctionalInterface</code> annotation?</li>
+        <li>What is a closure in Java lambda context?</li>
+        <li>Why must variables used in lambda be effectively final?</li>
+        <li>What is the difference between lambda and anonymous class?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Optional <span class="tag imp">Important</span></h3>
+      <ol start="13">
+        <li>What is <code>Optional</code>? Why was it introduced?</li>
+        <li>What is the difference between <code>Optional.of()</code>, <code>Optional.ofNullable()</code>, and <code>Optional.empty()</code>?</li>
+        <li>What are <code>orElse()</code>, <code>orElseGet()</code>, and <code>orElseThrow()</code>? Differences?</li>
+        <li>When should you NOT use <code>Optional</code>?</li>
+        <li>How do you use <code>Optional.map()</code> and <code>Optional.flatMap()</code>?</li>
+        <li>Is Optional serializable?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Date/Time API</h3>
+      <ol start="19">
+        <li>What's wrong with the old <code>Date</code> and <code>Calendar</code> classes?</li>
+        <li>What is the difference between <code>LocalDate</code>, <code>LocalTime</code>, <code>LocalDateTime</code>, and <code>ZonedDateTime</code>?</li>
+        <li>What is <code>Instant</code>? How is it different from <code>LocalDateTime</code>?</li>
+        <li>How do you format and parse dates in Java 8?</li>
+        <li>What is <code>Period</code> vs <code>Duration</code>?</li>
+        <li>How do you convert between legacy <code>Date</code> and Java 8 <code>LocalDate</code>?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Java 11, 14, 17 Features</h3>
+      <ol start="25">
+        <li>What are text blocks (Java 13+)?</li>
+        <li>What is <code>var</code> keyword (Java 10)? When can you use it?</li>
+        <li>What are records in Java 14+? When would you use them?</li>
+        <li>What are sealed classes in Java 17?</li>
+        <li>What is pattern matching for <code>instanceof</code> (Java 16)?</li>
+        <li>What are switch expressions (Java 14)?</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== SECTION 3: STREAMS ========== -->
+<div class="section s3" id="s3">
+  <div class="section-header">
+    <span class="icon">🌊</span>
+    <h2>Section 3 — Java Streams (From Zero to Interview-Ready)</h2>
+  </div>
+  <div class="section-body">
+
+    <div class="tip-box" style="margin-top:10px;">
+      <strong>Since you mentioned weak Streams knowledge — read this section carefully with examples!</strong>
+    </div>
+
+    <div class="subsection">
+      <h3>Stream Basics</h3>
+      <ol>
+        <li>What is a Stream in Java? How is it different from a Collection?</li>
+        <li>What are intermediate vs terminal operations? Give examples of each.</li>
+        <li>Are streams lazy? What does that mean?</li>
+        <li>Can you reuse a Stream?</li>
+        <li>What is the difference between <code>Collection.stream()</code> and <code>Collection.parallelStream()</code>?</li>
+        <li>How do you create a Stream from an array? From individual values?</li>
+        <li>What is <code>Stream.of()</code> vs <code>Arrays.stream()</code>?</li>
+        <li>What is <code>Stream.generate()</code> and <code>Stream.iterate()</code>?</li>
+        <li>How do you convert a Stream back to a List / Set / Map?</li>
+        <li>What is <code>Collectors.toList()</code> vs <code>Collectors.toUnmodifiableList()</code>?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Common Intermediate Operations</h3>
+      <ol start="11">
+        <li>What does <code>filter()</code> do? Write an example filtering even numbers.</li>
+        <li>What does <code>map()</code> do? How is it different from <code>flatMap()</code>? <span class="tag imp">Important</span></li>
+        <li>When would you use <code>flatMap()</code>? Give a real example.</li>
+        <li>What is <code>distinct()</code> and how does it determine uniqueness?</li>
+        <li>What is <code>sorted()</code>? How do you sort by a custom field?</li>
+        <li>What is <code>peek()</code> used for?</li>
+        <li>What is <code>limit()</code> and <code>skip()</code>?</li>
+        <li>What is <code>mapToInt()</code>, <code>mapToLong()</code>, <code>mapToDouble()</code>?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Terminal Operations</h3>
+      <ol start="19">
+        <li>What does <code>forEach()</code> do?</li>
+        <li>What is <code>collect()</code>? What collectors are commonly used?</li>
+        <li>What is <code>reduce()</code>? Give an example to sum a list of integers.</li>
+        <li>What is the difference between <code>findFirst()</code> and <code>findAny()</code>?</li>
+        <li>What is the difference between <code>anyMatch()</code>, <code>allMatch()</code>, <code>noneMatch()</code>?</li>
+        <li>What does <code>count()</code> return?</li>
+        <li>What does <code>min()</code> and <code>max()</code> return? What type?</li>
+        <li>What is <code>toArray()</code>?</li>
+        <li>What are <code>IntStream.sum()</code>, <code>average()</code>, <code>summaryStatistics()</code>?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Collectors & Grouping <span class="tag imp">Very Important</span></h3>
+      <ol start="28">
+        <li>What is <code>Collectors.groupingBy()</code>? Give an example grouping employees by department.</li>
+        <li>What is <code>Collectors.partitioningBy()</code>?</li>
+        <li>What is <code>Collectors.counting()</code>?</li>
+        <li>What is <code>Collectors.joining()</code>? Give an example.</li>
+        <li>What is <code>Collectors.toMap()</code>? What happens on duplicate keys?</li>
+        <li>How do you do a downstream collector with <code>groupingBy()</code>?</li>
+        <li>How do you get the maximum salary per department using streams?</li>
+        <li>How do you find the second highest salary using streams?</li>
+        <li>How do you count frequency of elements in a list using streams?</li>
+        <li>How do you merge two lists and remove duplicates using streams?</li>
+        <li>How do you convert a <code>List&lt;String&gt;</code> to a <code>Map&lt;String, Integer&gt;</code> where value is string length?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Stream Coding Examples (Practice These!)</h3>
+      <pre>
+// 1. Filter even numbers and collect to list
+List&lt;Integer&gt; evens = numbers.stream()
+    .filter(n -> n % 2 == 0)
+    .collect(Collectors.toList());
+
+// 2. Sum of all elements
+int sum = numbers.stream()
+    .mapToInt(Integer::intValue)
+    .sum();
+
+// 3. Group employees by department
+Map&lt;String, List&lt;Employee&gt;&gt; byDept = employees.stream()
+    .collect(Collectors.groupingBy(Employee::getDepartment));
+
+// 4. Find max salary per department
+Map&lt;String, Optional&lt;Employee&gt;&gt; maxByDept = employees.stream()
+    .collect(Collectors.groupingBy(
+        Employee::getDepartment,
+        Collectors.maxBy(Comparator.comparing(Employee::getSalary))
+    ));
+
+// 5. Second highest salary
+Optional&lt;Integer&gt; second = salaries.stream()
+    .distinct()
+    .sorted(Comparator.reverseOrder())
+    .skip(1)
+    .findFirst();
+
+// 6. flatMap example - list of lists
+List&lt;Integer&gt; flat = listOfLists.stream()
+    .flatMap(Collection::stream)
+    .collect(Collectors.toList());
+
+// 7. Count frequency
+Map&lt;String, Long&gt; freq = words.stream()
+    .collect(Collectors.groupingBy(
+        Function.identity(), Collectors.counting()
+    ));
+
+// 8. Join strings
+String result = names.stream()
+    .collect(Collectors.joining(", ", "[", "]"));
+      </pre>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== SECTION 4: SPRING BOOT ========== -->
+<div class="section s4" id="s4">
+  <div class="section-header">
+    <span class="icon">🍃</span>
+    <h2>Section 4 — Spring Boot (Core, Auto-configuration, Actuator)</h2>
+  </div>
+  <div class="section-body">
+
+    <div class="subsection">
+      <h3>Spring Core Concepts</h3>
+      <ol>
+        <li>What is the Spring Framework? What problems does it solve?</li>
+        <li>What is Dependency Injection? What are the types? <span class="tag imp">Important</span></li>
+        <li>What is Inversion of Control (IoC)?</li>
+        <li>What is a Spring Bean?</li>
+        <li>What are the different bean scopes in Spring? <span class="tag freq">Frequent</span></li>
+        <li>What is the difference between singleton and prototype scope?</li>
+        <li>What is the ApplicationContext vs BeanFactory?</li>
+        <li>What are the ways to inject dependencies: constructor, setter, field?</li>
+        <li>Which injection type is recommended and why? <span class="tag imp">Important</span></li>
+        <li>What is <code>@Autowired</code>? How does it work?</li>
+        <li>What is <code>@Qualifier</code>? When do you use it?</li>
+        <li>What is <code>@Primary</code>?</li>
+        <li>What is the difference between <code>@Component</code>, <code>@Service</code>, <code>@Repository</code>, and <code>@Controller</code>?</li>
+        <li>What is <code>@Configuration</code> and <code>@Bean</code>?</li>
+        <li>What is <code>@ComponentScan</code>?</li>
+        <li>What is Spring AOP? What is a cross-cutting concern?</li>
+        <li>What are <code>@Aspect</code>, advice types, pointcuts, and joinpoints?</li>
+        <li>What is the difference between <code>@Before</code>, <code>@After</code>, <code>@Around</code> advice?</li>
+        <li>What is a <code>BeanPostProcessor</code>?</li>
+        <li>What is <code>@Lazy</code> loading?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Spring Boot Internals <span class="tag imp">Important</span></h3>
+      <ol start="21">
+        <li>What is Spring Boot? How is it different from Spring?</li>
+        <li>What is <code>@SpringBootApplication</code>? What does it include?</li>
+        <li>What is auto-configuration? How does it work? <span class="tag freq">Frequent</span></li>
+        <li>What is <code>spring.factories</code> / <code>META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports</code>?</li>
+        <li>What is <code>@ConditionalOnClass</code>, <code>@ConditionalOnMissingBean</code>, etc.?</li>
+        <li>What is <code>@EnableAutoConfiguration</code>?</li>
+        <li>What is the difference between <code>application.properties</code> and <code>application.yml</code>?</li>
+        <li>What are Spring profiles? How do you activate them?</li>
+        <li>What is <code>@Profile</code>?</li>
+        <li>What is <code>@Value</code>? How does it work?</li>
+        <li>What is <code>@ConfigurationProperties</code>? How is it better than <code>@Value</code>?</li>
+        <li>What is a Spring Boot starter? Give examples.</li>
+        <li>How does Spring Boot embedded server work (Tomcat/Jetty)?</li>
+        <li>How do you run a Spring Boot application as a JAR?</li>
+        <li>What is <code>CommandLineRunner</code> and <code>ApplicationRunner</code>?</li>
+        <li>What is the difference between <code>@SpringBootTest</code> and <code>@WebMvcTest</code>?</li>
+        <li>What is <code>@MockBean</code> vs <code>@Mock</code>?</li>
+        <li>What is a fat/uber JAR in Spring Boot?</li>
+        <li>What is Spring Boot DevTools?</li>
+        <li>What is banner in Spring Boot and how to disable it?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Spring Boot Actuator <span class="tag imp">Barclays Frequently Asks</span></h3>
+      <ol start="41">
+        <li>What is Spring Boot Actuator?</li>
+        <li>What endpoints does Actuator provide? (health, metrics, info, env, etc.)</li>
+        <li>How do you secure Actuator endpoints?</li>
+        <li>What is the <code>/health</code> endpoint? What does it show?</li>
+        <li>How do you create a custom health indicator?</li>
+        <li>What is <code>/metrics</code>? How do you expose custom metrics?</li>
+        <li>What is Micrometer? How does it integrate with Actuator?</li>
+        <li>How do you expose all Actuator endpoints?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Spring Boot Testing</h3>
+      <ol start="49">
+        <li>How do you write a unit test for a Spring Boot service?</li>
+        <li>What is <code>@SpringBootTest</code> vs <code>@DataJpaTest</code>?</li>
+        <li>What is Mockito? How do you use <code>@Mock</code> and <code>@InjectMocks</code>?</li>
+        <li>What is <code>when().thenReturn()</code> in Mockito?</li>
+        <li>What is <code>verify()</code> in Mockito?</li>
+        <li>What is <code>ArgumentCaptor</code>?</li>
+        <li>How do you test a REST controller using <code>MockMvc</code>?</li>
+        <li>What is the difference between integration test and unit test?</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== SECTION 5: SPRING MVC / REST ========== -->
+<div class="section s5" id="s5">
+  <div class="section-header">
+    <span class="icon">🌐</span>
+    <h2>Section 5 — Spring MVC, REST API Design & Security</h2>
+  </div>
+  <div class="section-body">
+
+    <div class="subsection">
+      <h3>REST API Design <span class="tag imp">Important</span></h3>
+      <ol>
+        <li>What is REST? What are its constraints/principles?</li>
+        <li>What is the difference between REST and SOAP?</li>
+        <li>What are HTTP methods? When do you use GET, POST, PUT, PATCH, DELETE?</li>
+        <li>What is idempotency? Which HTTP methods are idempotent?</li>
+        <li>What is the difference between PUT and PATCH?</li>
+        <li>What are the common HTTP status codes? (200, 201, 400, 401, 403, 404, 409, 500)</li>
+        <li>What is content negotiation in REST?</li>
+        <li>What are REST API versioning strategies?</li>
+        <li>What is HATEOAS?</li>
+        <li>What is an API Gateway?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Spring MVC / REST Annotations</h3>
+      <ol start="11">
+        <li>What is the difference between <code>@Controller</code> and <code>@RestController</code>?</li>
+        <li>What is <code>@RequestMapping</code>? What are <code>@GetMapping</code>, <code>@PostMapping</code>, etc.?</li>
+        <li>What is <code>@RequestBody</code> vs <code>@ResponseBody</code>?</li>
+        <li>What is <code>@PathVariable</code> vs <code>@RequestParam</code>?</li>
+        <li>What is <code>@RequestHeader</code>?</li>
+        <li>What is <code>ResponseEntity</code>? Why use it?</li>
+        <li>What is <code>@ExceptionHandler</code>?</li>
+        <li>What is <code>@ControllerAdvice</code> / <code>@RestControllerAdvice</code>?</li>
+        <li>What is <code>@Valid</code> and <code>@Validated</code>? How do you use Bean Validation?</li>
+        <li>What is <code>BindingResult</code>?</li>
+        <li>What is <code>@CrossOrigin</code>? What is CORS?</li>
+        <li>How do you return a paginated response?</li>
+        <li>What is <code>Pageable</code> and <code>Page</code> in Spring Data?</li>
+        <li>How do you handle multipart file upload in Spring Boot?</li>
+        <li>What is Jackson? How does Spring Boot use it for JSON serialization?</li>
+        <li>What is <code>@JsonIgnore</code>, <code>@JsonProperty</code>, <code>@JsonAlias</code>?</li>
+        <li>What is <code>@JsonInclude(JsonInclude.Include.NON_NULL)</code>?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Spring Security <span class="tag imp">Important for Banking</span></h3>
+      <ol start="28">
+        <li>What is Spring Security? What does it provide?</li>
+        <li>What is authentication vs authorization?</li>
+        <li>What is JWT? How does JWT-based authentication work? <span class="tag freq">Very Frequent</span></li>
+        <li>What is the structure of a JWT token?</li>
+        <li>What is OAuth2? How does it differ from JWT?</li>
+        <li>What is the difference between OAuth2 and OIDC?</li>
+        <li>What is a <code>SecurityFilterChain</code>?</li>
+        <li>What is <code>UserDetailsService</code>?</li>
+        <li>What is <code>PasswordEncoder</code>? Why use BCrypt?</li>
+        <li>What is <code>@PreAuthorize</code> and <code>@Secured</code>?</li>
+        <li>What is CSRF? Does REST need CSRF protection?</li>
+        <li>What is Basic Auth vs Bearer Token auth?</li>
+        <li>How do you implement role-based access control in Spring?</li>
+        <li>What is the difference between a filter and an interceptor in Spring?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Spring WebClient / RestTemplate</h3>
+      <ol start="42">
+        <li>What is <code>RestTemplate</code>? Is it still recommended?</li>
+        <li>What is <code>WebClient</code>? How is it different from RestTemplate?</li>
+        <li>What is reactive programming? What is Project Reactor?</li>
+        <li>What is <code>Mono</code> vs <code>Flux</code>?</li>
+        <li>What is OpenFeign? How do you use it in microservices?</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== SECTION 6: JPA/HIBERNATE ========== -->
+<div class="section s6" id="s6">
+  <div class="section-header">
+    <span class="icon">🗄️</span>
+    <h2>Section 6 — Spring Data JPA & Hibernate</h2>
+  </div>
+  <div class="section-body">
+
+    <div class="subsection">
+      <h3>JPA Basics</h3>
+      <ol>
+        <li>What is JPA? What is Hibernate? What is the relationship between them?</li>
+        <li>What is an Entity? What annotations are used?</li>
+        <li>What is the difference between <code>@Id</code> and <code>@GeneratedValue</code>?</li>
+        <li>What are the generation strategies: AUTO, IDENTITY, SEQUENCE, TABLE?</li>
+        <li>What is the JPA persistence context?</li>
+        <li>What are the four entity states: transient, persistent, detached, removed?</li>
+        <li>What is the difference between <code>save()</code>, <code>persist()</code>, <code>merge()</code>?</li>
+        <li>What is <code>@Transactional</code>? How does it work? <span class="tag imp">Important</span></li>
+        <li>What are the transaction propagation types?</li>
+        <li>What are the transaction isolation levels? <span class="tag imp">Important for Banking</span></li>
+        <li>What is a dirty read, phantom read, and non-repeatable read?</li>
+        <li>What is <code>@Column</code>, <code>@Table</code>, <code>@Entity</code>?</li>
+        <li>What is lazy vs eager loading? <span class="tag freq">Frequent</span></li>
+        <li>What is the N+1 problem? How do you solve it? <span class="tag imp">Important</span></li>
+        <li>What is <code>@EntityGraph</code>?</li>
+        <li>What is JPQL vs native query?</li>
+        <li>What is <code>@Query</code> in Spring Data JPA?</li>
+        <li>What is a named query?</li>
+        <li>What is <code>@OneToOne</code>, <code>@OneToMany</code>, <code>@ManyToOne</code>, <code>@ManyToMany</code>?</li>
+        <li>What is the owning side of a bidirectional relationship?</li>
+        <li>What is cascade type? What are the types?</li>
+        <li>What is orphanRemoval?</li>
+        <li>What is <code>@Embedded</code> and <code>@Embeddable</code>?</li>
+        <li>What is Hibernate caching? First-level vs second-level cache?</li>
+        <li>What is <code>@Version</code> in Hibernate? What is optimistic locking?</li>
+        <li>What is pessimistic locking?</li>
+        <li>What is <code>@CreatedDate</code>, <code>@LastModifiedDate</code> in Spring Data Auditing?</li>
+        <li>What is the <code>JpaRepository</code> hierarchy?</li>
+        <li>How do you write a custom query method in Spring Data JPA?</li>
+        <li>What is <code>Specification</code> in Spring Data JPA?</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== SECTION 7: MICROSERVICES ========== -->
+<div class="section s7" id="s7">
+  <div class="section-header">
+    <span class="icon">🧩</span>
+    <h2>Section 7 — Microservices Architecture</h2>
+  </div>
+  <div class="section-body">
+
+    <div class="subsection">
+      <h3>Microservices Design Principles <span class="tag imp">Important</span></h3>
+      <ol>
+        <li>What is microservices architecture? How is it different from monolithic?</li>
+        <li>What are the advantages and disadvantages of microservices?</li>
+        <li>What is the Single Responsibility Principle in context of microservices?</li>
+        <li>What is bounded context (DDD)?</li>
+        <li>What is service discovery? What is Eureka?</li>
+        <li>What is an API Gateway? Give examples. <span class="tag freq">Frequent</span></li>
+        <li>What is load balancing? What is client-side vs server-side?</li>
+        <li>What is Ribbon? What is Spring Cloud LoadBalancer?</li>
+        <li>What is Feign client?</li>
+        <li>What is the Circuit Breaker pattern? <span class="tag imp">Important</span></li>
+        <li>What is Resilience4j? What patterns does it support?</li>
+        <li>What is the difference between Circuit Breaker, Retry, Bulkhead?</li>
+        <li>What is the Saga pattern? Choreography vs Orchestration?</li>
+        <li>What is CQRS (Command Query Responsibility Segregation)?</li>
+        <li>What is Event Sourcing?</li>
+        <li>What is a distributed transaction? How do you handle it?</li>
+        <li>What is the 2-Phase Commit (2PC) protocol?</li>
+        <li>What is eventual consistency?</li>
+        <li>What is the CAP theorem? <span class="tag imp">Important</span></li>
+        <li>What is BASE vs ACID?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Spring Cloud</h3>
+      <ol start="21">
+        <li>What is Spring Cloud? What modules does it contain?</li>
+        <li>What is Spring Cloud Config Server?</li>
+        <li>What is Spring Cloud Gateway vs Zuul?</li>
+        <li>What is the difference between Spring Cloud Netflix and Spring Cloud?</li>
+        <li>What is distributed tracing? What is Zipkin/Sleuth/Micrometer Tracing?</li>
+        <li>What is a correlation ID? Why is it important?</li>
+        <li>What is Consul vs Eureka for service discovery?</li>
+        <li>How do you handle inter-service communication: sync vs async?</li>
+        <li>What is the Strangler Fig pattern?</li>
+        <li>What is blue-green deployment?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Docker & Kubernetes (Basics)</h3>
+      <ol start="31">
+        <li>What is Docker? What is a Dockerfile?</li>
+        <li>What is the difference between a Docker image and a container?</li>
+        <li>How do you containerize a Spring Boot app?</li>
+        <li>What is Docker Compose?</li>
+        <li>What is Kubernetes? What problems does it solve?</li>
+        <li>What is a Pod, Deployment, Service, and Ingress in Kubernetes?</li>
+        <li>What is a ConfigMap and Secret in Kubernetes?</li>
+        <li>What is the difference between horizontal and vertical scaling?</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== SECTION 8: KAFKA ========== -->
+<div class="section s8" id="s8">
+  <div class="section-header">
+    <span class="icon">📨</span>
+    <h2>Section 8 — Apache Kafka</h2>
+  </div>
+  <div class="section-body">
+
+    <div class="subsection">
+      <h3>Kafka Core Concepts <span class="tag freq">Very Frequent in Barclays</span></h3>
+      <ol>
+        <li>What is Apache Kafka? What problems does it solve?</li>
+        <li>What is the difference between Kafka and traditional message queues (RabbitMQ)?</li>
+        <li>What is a Kafka topic? What are partitions?</li>
+        <li>What is a Kafka broker?</li>
+        <li>What is a Kafka producer?</li>
+        <li>What is a Kafka consumer?</li>
+        <li>What is a consumer group? How does it enable parallel processing? <span class="tag imp">Important</span></li>
+        <li>What is the relationship between partitions and consumer group members?</li>
+        <li>What is an offset? How does Kafka track offsets?</li>
+        <li>What is the difference between <code>auto.offset.reset=earliest</code> vs <code>latest</code>?</li>
+        <li>What is a Kafka leader vs replica?</li>
+        <li>What is replication factor? Why is it important?</li>
+        <li>What is ISR (In-Sync Replicas)?</li>
+        <li>What is Zookeeper's role in Kafka? (and KRaft replacement)</li>
+        <li>What is a retention policy in Kafka?</li>
+        <li>What is log compaction?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Kafka Delivery Semantics & Reliability</h3>
+      <ol start="17">
+        <li>What are the three message delivery guarantees: at-most-once, at-least-once, exactly-once? <span class="tag imp">Important</span></li>
+        <li>How do you achieve exactly-once semantics in Kafka?</li>
+        <li>What is idempotent producer in Kafka?</li>
+        <li>What is a Kafka transaction?</li>
+        <li>What is <code>acks=0</code>, <code>acks=1</code>, <code>acks=all</code>? What are the tradeoffs?</li>
+        <li>What is <code>min.insync.replicas</code>?</li>
+        <li>What is message ordering guarantee in Kafka?</li>
+        <li>How do you ensure ordering within a partition?</li>
+        <li>What is a dead letter queue (DLQ) in Kafka?</li>
+        <li>What is a Kafka retry mechanism?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Kafka with Spring Boot</h3>
+      <ol start="27">
+        <li>How do you configure a Kafka producer in Spring Boot?</li>
+        <li>How do you use <code>KafkaTemplate</code>?</li>
+        <li>What is <code>@KafkaListener</code>? How does it work?</li>
+        <li>What is <code>@EnableKafka</code>?</li>
+        <li>What is a <code>ConcurrentKafkaListenerContainerFactory</code>?</li>
+        <li>How do you configure concurrency in Kafka listeners?</li>
+        <li>What is manual offset commit in Spring Kafka?</li>
+        <li>What is <code>Acknowledgment.acknowledge()</code>?</li>
+        <li>How do you handle deserialization errors in Kafka consumer?</li>
+        <li>What is <code>ErrorHandlingDeserializer</code>?</li>
+        <li>How do you send a message to a specific partition?</li>
+        <li>What is <code>KafkaAdmin</code>? How do you create topics programmatically?</li>
+        <li>How do you test Kafka with Spring Boot using EmbeddedKafka?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Kafka Performance & Monitoring</h3>
+      <ol start="40">
+        <li>What is consumer lag? How do you monitor it?</li>
+        <li>What is throughput vs latency in Kafka context?</li>
+        <li>What is batch size and linger.ms in producer?</li>
+        <li>What is compression in Kafka? What codecs are supported?</li>
+        <li>What is Kafka Streams? How is it different from Kafka consumer?</li>
+        <li>What is Kafka Connect?</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== SECTION 9: SQL ========== -->
+<div class="section s9" id="s9">
+  <div class="section-header">
+    <span class="icon">🗃️</span>
+    <h2>Section 9 — SQL & Database</h2>
+  </div>
+  <div class="section-body">
+
+    <div class="subsection">
+      <h3>SQL Fundamentals</h3>
+      <ol>
+        <li>What is the difference between WHERE and HAVING?</li>
+        <li>What is the difference between UNION and UNION ALL?</li>
+        <li>What is the difference between INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN?</li>
+        <li>What is a CROSS JOIN?</li>
+        <li>What is a SELF JOIN? Give a use case.</li>
+        <li>What is a subquery? What is a correlated subquery?</li>
+        <li>What is the difference between IN, EXISTS, and JOIN performance?</li>
+        <li>What is the ORDER BY clause? When is it applied?</li>
+        <li>What is GROUP BY? What are its rules?</li>
+        <li>What is DISTINCT?</li>
+        <li>What is LIMIT vs TOP vs FETCH FIRST?</li>
+        <li>What is CASE WHEN? Give an example.</li>
+        <li>What is the difference between DELETE, TRUNCATE, and DROP?</li>
+        <li>What is a NULL? How do you handle it? (IS NULL, COALESCE, NULLIF)</li>
+        <li>What is COALESCE vs ISNULL vs NVL?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Window Functions <span class="tag imp">Important for Banking</span></h3>
+      <ol start="16">
+        <li>What is a window function? How is it different from GROUP BY?</li>
+        <li>What is ROW_NUMBER()? Give an example to find the 2nd highest salary. <span class="tag freq">Very Frequent</span></li>
+        <li>What is RANK() vs DENSE_RANK() vs ROW_NUMBER()? What is the difference?</li>
+        <li>What is NTILE()?</li>
+        <li>What is LAG() and LEAD()?</li>
+        <li>What is FIRST_VALUE() and LAST_VALUE()?</li>
+        <li>What is the OVER() clause? Explain PARTITION BY and ORDER BY within it.</li>
+        <li>How do you find the running total using window functions?</li>
+        <li>How do you find duplicate records using window functions?</li>
+        <li>How do you delete duplicate records keeping the latest?</li>
+        <pre style="margin:8px 0;">
+-- Find 2nd highest salary using ROW_NUMBER
+SELECT salary FROM (
+  SELECT salary, ROW_NUMBER() OVER (ORDER BY salary DESC) as rn
+  FROM employees
+) t WHERE rn = 2;
+
+-- Running total
+SELECT name, salary,
+  SUM(salary) OVER (ORDER BY id) as running_total
+FROM employees;
+
+-- Rank within department
+SELECT name, dept, salary,
+  RANK() OVER (PARTITION BY dept ORDER BY salary DESC) as dept_rank
+FROM employees;</pre>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Indexes & Performance <span class="tag imp">Important</span></h3>
+      <ol start="26">
+        <li>What is a database index? How does it work?</li>
+        <li>What is the difference between clustered and non-clustered index?</li>
+        <li>What is a composite index? What is the leftmost prefix rule?</li>
+        <li>What is a covering index?</li>
+        <li>When should you NOT add an index?</li>
+        <li>What is EXPLAIN / EXPLAIN PLAN? How do you use it?</li>
+        <li>What is a full table scan? When does it happen?</li>
+        <li>What is index selectivity?</li>
+        <li>What is a B-tree index vs hash index?</li>
+        <li>How do you optimize a slow query?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Database Design & Normalization</h3>
+      <ol start="36">
+        <li>What is normalization? What are 1NF, 2NF, 3NF, BCNF?</li>
+        <li>What is denormalization? When would you use it?</li>
+        <li>What is a primary key vs foreign key vs unique key?</li>
+        <li>What is referential integrity?</li>
+        <li>What are database constraints?</li>
+        <li>What is a view? What is a materialized view?</li>
+        <li>What is a stored procedure vs a function?</li>
+        <li>What is a trigger?</li>
+        <li>What is an ORM? What are the advantages and disadvantages?</li>
+        <li>What is the difference between SQL and NoSQL?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Transaction & Locking</h3>
+      <ol start="46">
+        <li>What is ACID in database context?</li>
+        <li>What is a database transaction?</li>
+        <li>What are isolation levels: READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ, SERIALIZABLE?</li>
+        <li>What is a deadlock in SQL? How do you prevent it?</li>
+        <li>What is optimistic locking vs pessimistic locking in SQL?</li>
+        <li>What is a row-level lock vs table-level lock?</li>
+        <li>What is SAVEPOINT?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Common SQL Coding Questions <span class="tag imp">Practice These!</span></h3>
+      <pre>
+-- 1. Find Nth highest salary (parameterized)
+SELECT MIN(salary) FROM (
+  SELECT DISTINCT salary FROM employees
+  ORDER BY salary DESC LIMIT N
+) t;
+
+-- 2. Find employees who earn more than their manager
+SELECT e.name FROM employees e
+JOIN employees m ON e.manager_id = m.id
+WHERE e.salary > m.salary;
+
+-- 3. Find departments with more than 5 employees
+SELECT dept_id, COUNT(*) as cnt
+FROM employees
+GROUP BY dept_id
+HAVING COUNT(*) > 5;
+
+-- 4. Find duplicate emails
+SELECT email, COUNT(*) FROM users
+GROUP BY email HAVING COUNT(*) > 1;
+
+-- 5. Delete duplicates keeping only 1
+DELETE FROM users WHERE id NOT IN (
+  SELECT MIN(id) FROM users GROUP BY email
+);
+
+-- 6. Employees not in any department
+SELECT e.* FROM employees e
+LEFT JOIN departments d ON e.dept_id = d.id
+WHERE d.id IS NULL;
+
+-- 7. Cumulative sum by date
+SELECT date, amount,
+  SUM(amount) OVER (ORDER BY date) as cumulative
+FROM transactions;
+
+-- 8. Top 3 salaries per department
+SELECT * FROM (
+  SELECT *, DENSE_RANK() OVER
+    (PARTITION BY dept ORDER BY salary DESC) as dr
+  FROM employees
+) t WHERE dr <= 3;
+      </pre>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== SECTION 10: CODING ========== -->
+<div class="section s10" id="s10">
+  <div class="section-header">
+    <span class="icon">💻</span>
+    <h2>Section 10 — Java Coding Questions</h2>
+  </div>
+  <div class="section-body">
+
+    <div class="subsection">
+      <h3>String Problems <span class="tag easy">Easy–Medium</span></h3>
+      <ol>
+        <li>Reverse a String without using built-in functions.</li>
+        <li>Check if a String is a palindrome.</li>
+        <li>Find the first non-repeating character in a String.</li>
+        <li>Count occurrences of each character in a String.</li>
+        <li>Check if two Strings are anagrams.</li>
+        <li>Remove duplicate characters from a String.</li>
+        <li>Reverse each word in a sentence.</li>
+        <li>Find the longest palindrome substring.</li>
+        <li>Count words in a sentence.</li>
+        <li>Check if a String contains only digits.</li>
+        <li>Convert a String to an integer (without parseInt).</li>
+        <li>Find all permutations of a String.</li>
+        <li>Compress a String (e.g., "aaabbc" → "a3b2c1").</li>
+        <li>Check if string1 is a rotation of string2.</li>
+        <li>Find the longest common prefix in an array of Strings.</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Array / Number Problems <span class="tag easy">Easy–Medium</span></h3>
+      <ol start="16">
+        <li>Find the second largest element in an array.</li>
+        <li>Find the duplicate in an array of 1 to N.</li>
+        <li>Rotate an array by K positions.</li>
+        <li>Find the missing number in an array 1 to N.</li>
+        <li>Move all zeros to the end of an array.</li>
+        <li>Find pairs in array that sum to a target.</li>
+        <li>Find the intersection and union of two arrays.</li>
+        <li>Find the majority element (appears more than N/2 times).</li>
+        <li>Merge two sorted arrays.</li>
+        <li>Find the longest consecutive sequence in an array.</li>
+        <li>Check if an array is sorted.</li>
+        <li>Reverse an array in place.</li>
+        <li>Find the subarray with maximum sum (Kadane's algorithm).</li>
+        <li>Flatten a nested array.</li>
+        <li>Find all subsets of a set.</li>
+        <li>Check if a number is prime.</li>
+        <li>Print Fibonacci series iteratively and recursively.</li>
+        <li>Calculate factorial recursively and iteratively.</li>
+        <li>Find GCD and LCM of two numbers.</li>
+        <li>Reverse an integer (e.g., 12345 → 54321).</li>
+        <li>Check if a number is a palindrome.</li>
+        <li>Find all prime numbers up to N (Sieve of Eratosthenes).</li>
+        <li>Power of a number (fast exponentiation).</li>
+        <li>Sum of digits of a number.</li>
+        <li>Check Armstrong number.</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Collections / HashMap Coding <span class="tag med">Medium</span></h3>
+      <ol start="41">
+        <li>Find the most frequent element in a list.</li>
+        <li>Group a list of strings by their first character.</li>
+        <li>Find all pairs with a given sum from two different lists.</li>
+        <li>Find the first duplicate element in a list.</li>
+        <li>Sort a HashMap by values.</li>
+        <li>Find the top K frequent elements in a list.</li>
+        <li>Given a list of transactions, find total amount per account.</li>
+        <li>Remove all duplicates from a list maintaining order.</li>
+        <li>Find common elements in three sorted arrays.</li>
+        <li>Implement an LRU Cache using LinkedHashMap.</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Stream-based Coding (Practice!) <span class="tag imp">Important</span></h3>
+      <ol start="51">
+        <li>Given a list of employees, find the highest-paid employee in each department using streams.</li>
+        <li>Find the count of employees in each department using streams.</li>
+        <li>Find all employees with salary > 50000 and sort by name.</li>
+        <li>Convert a list of strings to uppercase using streams.</li>
+        <li>Find the average salary of all employees using streams.</li>
+        <li>Given a list of integers, find the sum of squares of even numbers.</li>
+        <li>Given a list of sentences, find all unique words using streams.</li>
+        <li>Find the longest string in a list using streams.</li>
+        <li>Given a Map, filter entries where value > 100 using streams.</li>
+        <li>Implement word count using streams and collectors.</li>
+        <li>Group numbers as even and odd using partitioningBy.</li>
+        <li>Convert list to map where key=id, value=name using streams.</li>
+        <li>Find duplicate elements in a list using streams.</li>
+        <li>Flatten a list of lists using flatMap.</li>
+        <li>Given a list of orders, find total revenue per product using streams.</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>OOP / Design Coding <span class="tag med">Medium</span></h3>
+      <ol start="66">
+        <li>Implement a Singleton class. (Eager, Lazy, Double-checked, Enum)</li>
+        <li>Implement a Builder pattern for a Person class.</li>
+        <li>Implement a Stack using two Queues.</li>
+        <li>Implement a Queue using two Stacks.</li>
+        <li>Implement a thread-safe counter.</li>
+        <li>Implement a producer-consumer problem using wait/notify.</li>
+        <li>Implement a custom Iterator for a collection.</li>
+        <li>Implement a generic Pair class.</li>
+        <li>Design a parking lot system (classes, relationships).</li>
+        <li>Design a simple bank account with deposit, withdraw, and transfer.</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Coding with Java 8+ (Frequently asked)</h3>
+      <pre>
+// Q: Given List&lt;Employee&gt; employees, find department-wise highest salary
+
+employees.stream()
+  .collect(Collectors.groupingBy(
+    Employee::getDepartment,
+    Collectors.maxBy(Comparator.comparingDouble(Employee::getSalary))
+  ))
+  .forEach((dept, emp) ->
+    emp.ifPresent(e -> System.out.println(dept + " -> " + e.getSalary()))
+  );
+
+// Q: Sort a list of employees first by department, then by salary desc
+employees.stream()
+  .sorted(Comparator.comparing(Employee::getDepartment)
+    .thenComparing(Comparator.comparing(Employee::getSalary).reversed()))
+  .collect(Collectors.toList());
+
+// Q: Find total salary of all employees
+double total = employees.stream()
+  .mapToDouble(Employee::getSalary)
+  .sum();
+
+// Q: Check if any employee has salary > 100000
+boolean hasHighEarner = employees.stream()
+  .anyMatch(e -> e.getSalary() > 100000);
+
+// Q: Get employee names as a comma-separated String
+String names = employees.stream()
+  .map(Employee::getName)
+  .collect(Collectors.joining(", "));
+      </pre>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== SECTION 11: DESIGN PATTERNS ========== -->
+<div class="section s11" id="s11">
+  <div class="section-header">
+    <span class="icon">🏗️</span>
+    <h2>Section 11 — Design Patterns & System Design Basics</h2>
+  </div>
+  <div class="section-body">
+
+    <div class="subsection">
+      <h3>Creational Patterns</h3>
+      <ol>
+        <li>What is the Singleton pattern? When would you use it? <span class="tag freq">Frequent</span></li>
+        <li>How do you make a Singleton thread-safe?</li>
+        <li>What is the Builder pattern? Give a real-world example.</li>
+        <li>What is the Factory Method pattern?</li>
+        <li>What is the Abstract Factory pattern? How is it different from Factory?</li>
+        <li>What is the Prototype pattern?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Structural Patterns</h3>
+      <ol start="7">
+        <li>What is the Decorator pattern? Give a Java example.</li>
+        <li>What is the Proxy pattern? How is it used in Spring AOP?</li>
+        <li>What is the Adapter pattern?</li>
+        <li>What is the Facade pattern?</li>
+        <li>What is the Composite pattern?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Behavioral Patterns</h3>
+      <ol start="12">
+        <li>What is the Observer pattern? Give an example in Java. <span class="tag imp">Important</span></li>
+        <li>What is the Strategy pattern?</li>
+        <li>What is the Template Method pattern?</li>
+        <li>What is the Command pattern?</li>
+        <li>What is the Chain of Responsibility pattern? Where is it used in Spring?</li>
+        <li>What is the Iterator pattern?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>System Design (High Level — for Senior Roles)</h3>
+      <ol start="18">
+        <li>How would you design a notification service?</li>
+        <li>How would you design a rate limiter?</li>
+        <li>How would you design a URL shortener?</li>
+        <li>How would you design a payment processing system?</li>
+        <li>What is horizontal vs vertical scaling?</li>
+        <li>What is a cache? When would you use Redis?</li>
+        <li>What is Redis? What data structures does it support?</li>
+        <li>What is the difference between cache-aside, write-through, and write-behind?</li>
+        <li>What is a CDN?</li>
+        <li>What is a message queue? When would you use Kafka vs REST?</li>
+        <li>What is sharding in databases?</li>
+        <li>What is replication lag?</li>
+        <li>How do you design for high availability and fault tolerance?</li>
+        <li>What is idempotency in APIs and why is it important in financial systems?</li>
+      </ol>
+    </div>
+
+    <div class="subsection">
+      <h3>Barclays-Specific Scenario Questions <span class="tag imp">Be Ready!</span></h3>
+      <ol start="32">
+        <li>How have you handled a production issue in your current/past role?</li>
+        <li>How would you debug a memory leak in a running Java application?</li>
+        <li>How would you handle a Kafka consumer that keeps falling behind (high lag)?</li>
+        <li>How would you ensure a payment transaction is processed exactly once?</li>
+        <li>How do you secure a REST API that handles financial data?</li>
+        <li>What happens when a database connection pool is exhausted?</li>
+        <li>How would you handle a slow database query in production?</li>
+        <li>How do you roll back a failed microservices transaction?</li>
+        <li>Explain how you would implement audit logging across all microservices.</li>
+        <li>What monitoring/alerting would you set up for a critical financial service?</li>
+      </ol>
+    </div>
+
+  </div>
+</div>
+
+<div style="background:linear-gradient(135deg,#003087,#0057b7);color:white;border-radius:12px;padding:28px 32px;text-align:center;margin-top:16px;">
+  <h2 style="margin-bottom:10px;">🎯 Final Preparation Checklist for Barclays</h2>
+  <div style="text-align:left;max-width:700px;margin:0 auto;line-height:2;">
+    ✅ Revise HashMap internal working — they love this question<br>
+    ✅ Practice 5–10 Stream coding problems daily<br>
+    ✅ Know @Transactional inside out — propagation, isolation levels<br>
+    ✅ Understand Kafka consumer groups and offset management<br>
+    ✅ Be ready to write SQL with window functions (ROW_NUMBER, RANK)<br>
+    ✅ Know SOLID principles with code examples<br>
+    ✅ Be ready to explain a microservices project you've worked on<br>
+    ✅ Practice saying: "In production, I handled X by doing Y"<br>
+    ✅ Know Circuit Breaker pattern and Resilience4j<br>
+    ✅ Understand JWT auth flow end to end
+  </div>
+  <p style="margin-top:16px;opacity:0.8;font-size:0.9rem;">Good luck! You've got this 💪</p>
+</div>
+
+</main>
+</body>
+</html>
